@@ -78,10 +78,10 @@ section{max-width:1100px;margin:auto;padding:70px 6% 30px}
 .hc{width:68px;height:98px;margin-left:-20px;border-radius:10px;background:#fff;color:#14151c;font:800 1.3rem 'Bricolage Grotesque';display:grid;place-items:center;box-shadow:0 6px 14px rgba(0,0,0,.25);animation:dr .6s cubic-bezier(.2,.9,.2,1) both;border:1px solid var(--ln)}
 .hc.red{color:#d81f43}@keyframes dr{from{transform:rotateY(180deg) translateY(-30px);opacity:0}to{transform:none;opacity:1}}
 .msg{min-height:1.6em;font-weight:600}
-/* video */
-.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
-.vd{aspect-ratio:9/14;border-radius:20px;position:relative;overflow:hidden;color:#fff;display:grid;place-items:center;font-size:3.6rem;transition:transform .2s;background:var(--g1);box-shadow:0 10px 24px rgba(0,0,0,.18)}
-.vd .tx{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:.8rem;line-height:1.3}.vd .tx b{display:block}
+/* galeri */
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.vd{aspect-ratio:3/4;border-radius:22px;position:relative;overflow:hidden;background:var(--bg2);box-shadow:0 10px 24px rgba(0,0,0,.18);transition:transform .2s}
+.vd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .cts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .ct{display:block;background:var(--pn);padding:24px;border-radius:24px;box-shadow:0 0 0 1px var(--ln);transition:transform .15s}.ct .i{font-size:2.4rem}.ct b{color:var(--cy)}.ct h3{font-size:1.2rem}
 .tl{transform-style:preserve-3d}
@@ -116,7 +116,6 @@ body.lock{overflow:hidden;height:100vh}
 .ball{display:inline-block;position:relative;width:1em;height:1em;border-radius:50%;overflow:hidden;vertical-align:middle;box-shadow:inset -.08em -.1em .18em rgba(0,0,0,.3);background:linear-gradient(#3a1a0c,#3a1a0c) center/2px 100% no-repeat,linear-gradient(#3a1a0c,#3a1a0c) center/100% 2px no-repeat,radial-gradient(circle at 35% 30%,#f59a4c,#e8742a 55%,#b8391f)}
 .ball::before,.ball::after{content:"";position:absolute;top:-10%;width:90%;height:120%;border:2px solid #3a1a0c;border-radius:50%}.ball::before{left:-72%}.ball::after{right:-72%}
 .mcard{display:grid;place-items:center;width:72px;height:100px;border-radius:10px;background:#fff;color:#14151c;font:800 1.8rem 'Bricolage Grotesque',sans-serif;font-style:normal;transform:rotate(-8deg);box-shadow:0 10px 18px rgba(0,0,0,.3)}
-.play{position:relative;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.22)}.play::after{content:"";position:absolute;left:21px;top:16px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
 .ct .i{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font:800 1.1rem 'Bricolage Grotesque',sans-serif;background:linear-gradient(135deg,var(--cy),var(--pk));color:#fff;margin-bottom:10px}
 #tr{background:#14151c;clip-path:circle(0 at var(--x,50%) var(--y,50%));transition:clip-path .6s cubic-bezier(.7,0,.2,1)}
 #tr::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 15%,color-mix(in srgb,var(--cy) 30%,transparent),transparent 50%),radial-gradient(circle at 80% 85%,color-mix(in srgb,var(--pk) 30%,transparent),transparent 50%)}
@@ -132,7 +131,7 @@ body.lock{overflow:hidden;height:100vh}
 <body class="lock">
 <div id="ld"><div class="lc"><div class="lorb"><i class="lring"></i><span class="lbl"><i class="ball"></i></span><b class="lcd" style="--d:0s">A♠</b><b class="lcd red" style="--d:-1.07s">K♥</b><b class="lcd red" style="--d:-2.13s">7♦</b></div><div class="lsh"></div><h2 class="dp tt">Azzam Aksan</h2><div class="lbar"><i id="lf"></i></div><div class="lm"><span id="lp">0</span>% · <span id="lt">Memanaskan badan…</span></div></div></div>
 <div id="tr"><div class="tc"><i class="ball" id="tre"></i><div class="dp" id="trn"></div><i class="tbar"><b></b></i></div></div>
-<nav class="nav" id="nav"><a href="#home" class="on">Beranda</a><a href="#profil">Profil</a><a href="#hobi">Hobi</a><a href="#main">Main</a><a href="#video">Video</a><a href="#kontak">Kontak</a></nav>
+<nav class="nav" id="nav"><a href="#home" class="on">Beranda</a><a href="#profil">Profil</a><a href="#hobi">Hobi</a><a href="#main">Main</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></nav>
 
 <section id="home">
 <div>
@@ -177,7 +176,7 @@ body.lock{overflow:hidden;height:100vh}
 <button class="btn" id="dw">Tarik kartu</button><button class="btn g" id="rsb">Kocok ulang</button></div>
 </div></section>
 
-<section id="video"><div class="hd rv"><h2>Video <span class="tt">terbaru</span></h2><p>Contoh isi galeri. Ganti judul dan angkanya sesukamu.</p></div>
+<section id="galeri"><div class="hd rv"><h2>Galeri <span class="tt">Azzam</span></h2><p>Tiga momen pilihan dari lapangan dan meja remi.</p></div>
 <div class="vg" id="vg"></div></section>
 
 <section id="kontak"><div class="hd rv"><h2>Ayo <span class="tt">ngobrol</span></h2><p>Ajak main basket atau remi kapan saja.</p></div>
@@ -195,12 +194,12 @@ $('#yr').textContent=new Date().getFullYear();
 var LT=['Memanaskan badan…','Mengocok kartu…','Mengecek ring…','Siap tembak!'],lp=0;
 var lv=setInterval(function(){lp=Math.min(100,lp+Math.random()*7+2);$('#lf').style.width=lp+'%';$('#lp').textContent=Math.floor(lp);$('#lt').textContent=LT[Math.min(3,lp/26|0)];if(lp>=100){clearInterval(lv);setTimeout(function(){$('#ld').classList.add('go');document.body.classList.remove('lock');setTimeout(function(){$('#ld').remove()},800)},350)}},RM?5:80);
 /* transisi saat pindah bagian */
-var TN={home:['','Beranda'],profil:['','Profil'],hobi:['','Hobi'],main:['','Mini game'],video:['','Video'],kontak:['','Kontak']},trb=false;
+var TN={home:['','Beranda'],profil:['','Profil'],hobi:['','Hobi'],main:['','Mini game'],galeri:['','Galeri'],kontak:['','Kontak']},trb=false;
 document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a||RM)return;var id=a.getAttribute('href').slice(1),s=id&&document.getElementById(id);if(!s)return;e.preventDefault();if(trb)return;trb=true;var T=$('#tr'),t=TN[id]||['',id];$('#trn').textContent=t[1];T.style.setProperty('--x',(e.clientX||innerWidth/2)+'px');T.style.setProperty('--y',(e.clientY||innerHeight/2)+'px');T.style.transition='none';T.className='on';void T.offsetWidth;T.style.transition='';T.classList.add('in');
 setTimeout(function(){scrollTo({top:s.getBoundingClientRect().top+scrollY-(id==='home'?0:70),behavior:'instant'});$$('.rv',s).forEach(function(x){x.classList.remove('in');io.observe(x)});setTimeout(function(){T.classList.remove('in');T.classList.add('out');setTimeout(function(){T.className='';trb=false},750)},350)},900)},true);
-/* video tiles */
-var V=[['','Swish dari tengah lapangan','128 rb','#e8742a,#b8391f'],['','Kocok kartu ala pro','96 rb','#1d6b6b,#2b2350'],['','Tantangan tiga angka','210 rb','#3a52d9,#7a3ad9'],['','Remi sampai larut','74 rb','#2b2350,#e8294f'],['','Dribble sore hari','152 rb','#e8742a,#e8294f'],['','Tips turun kartu','88 rb','#0fb5b0,#2b2350']];
-$('#vg').innerHTML=V.map(function(v){return '<div class="vd rv tl" style="--g1:linear-gradient(160deg,'+v[3]+')">'+'<i class="play"></i><div class="tx"><b>'+v[1]+'</b>'+v[2]+' tayangan</div></div>'}).join('');
+/* galeri: 3 foto */
+var G=['azzam.png','azzam1.png','azzam2.png'];
+$('#vg').innerHTML=G.map(function(src,i){return '<div class="vd rv tl"><img src="'+src+'" alt="Galeri Azzam '+(i+1)+'" loading="lazy"></div>'}).join('');
 /* reveal + counters */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);t.classList.add('in');$$('[data-n]',t).forEach(function(b){var n=+b.dataset.n,c=0,iv=setInterval(function(){c+=Math.max(1,n/40);if(c>=n){c=n;clearInterval(iv)}b.textContent=Math.floor(c).toLocaleString('id-ID')},30)})})},{threshold:.15});
 $$('.rv').forEach(function(e){io.observe(e)});
